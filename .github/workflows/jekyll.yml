@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>ZenninWeb - Página Oficial</title>
+
+    <!-- Meta etiquetas para SEO -->
+    <meta name="description" content="ZenninWeb: Página oficial de Zennin, con enlaces a Discord y YouTube. Únete a la comunidad y sigue su contenido.">
+    <meta name="keywords" content="Zennin, ZenninWeb, Discord, YouTube, Comunidad Zennin">
+    <meta name="author" content="Zennin">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            /* Fondo del canal de YouTube de Zorikzennin */
+            background: url('https://yt3.googleusercontent.com/wxd8nxAFlme_QhsFS0NmLDz6yeuW6PdzjMP-eY5HdyvpnY3aWZaXTIH-ZXTwS_ZqfnRkzQSIMA=w1138-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj') no-repeat center center fixed;
+            background-size: cover;
+
+            font-family: Arial, sans-serif;
+            color: white;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Fondo semi-transparente para mejor legibilidad */
+        .overlay {
+            background-color: rgba(0, 0, 0, 0.6);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 60px 20px;
+        }
+
+        h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 1.2em;
+            margin-bottom: 40px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin: 15px;
+            padding: 15px 30px;
+            font-size: 1.1em;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: transform 0.2s, opacity 0.2s;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            opacity: 0.9;
+        }
+
+        .discord {
+            background-color: #5865F2;
+        }
+
+        .youtube {
+            background-color: #FF0000;
+        }
+
+        footer {
+            margin-top: 60px;
+            font-size: 0.9em;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+    <div class="overlay">
+        <h1>ZenninWeb</h1>
+        <p>Bienvenido a la página oficial de Zennin 🚀</p>
+
+        <a class="btn discord" href="https://discord.gg/3DZC9M5Z5q" target="_blank">
+            💬 Únete a mi Discord
+        </a>
+
+        <a class="btn youtube" href="https://www.youtube.com/@Zorikzennin" target="_blank">
+            ▶️ Mi YouTube
+        </a>
+
+        <footer>
+            © 2025 - ZenninWeb | Hecho con ❤️
+        </footer>
+    </div>
+</body>
+</html>
+
